@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/stock-app/static/css/main.0330725f.css",
+    "main.js": "/stock-app/static/js/main.5732529f.js",
+    "static/js/453.3ebb2934.chunk.js": "/stock-app/static/js/453.3ebb2934.chunk.js",
+    "index.html": "/stock-app/index.html",
+    "main.0330725f.css.map": "/stock-app/static/css/main.0330725f.css.map",
+    "main.5732529f.js.map": "/stock-app/static/js/main.5732529f.js.map",
+    "453.3ebb2934.chunk.js.map": "/stock-app/static/js/453.3ebb2934.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.0330725f.css",
+    "static/js/main.5732529f.js"
+  ]
+}
